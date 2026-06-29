@@ -4,7 +4,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-Koshur--Diacritizer-b31b1b)](https://arxiv.org/abs/2606.15883)
 [![arXiv](https://img.shields.io/badge/arXiv-Koshur--Pixel-b31b1b)](https://arxiv.org/abs/2606.23144)
-[![HuggingFace](https://img.shields.io/badge/🤗-Faizaniqbal-FFD21E)](https://huggingface.co/Faizaniqbal)
+[![HuggingFace](https://img.shields.io/badge/🤗-Faizaniqbal-FFD21E)](https://huggingface.co/Faizaniqbal/KoshurAI_Tarjuma_v3)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)
 
 ---
